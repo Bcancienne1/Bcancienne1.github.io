@@ -112,14 +112,14 @@ const LEVELS = [
     { type: "enemy", kind: "bug", x: 2600, y: groundY },
     { type: "powerup", kind: "healthUp", x: 5050, y: groundY - 50 },
 
-    { type: "platform", kind: "basicPlatform", x: 2900, y: groundY - 30 },
-    { type: "obstacle", kind: "spikes", x: 3050, y: groundY },
+    { type: "platform", kind: "basicPlatform", x: 2500, y: groundY - 25 },
+    { type: "obstacle", kind: "spikes", x: 3300, y: groundY },
+    { type: "enemy", kind: "bug", x: 3500, y: groundY },
+    { type: "obstacle", kind: "spikes", x: 3700, y: groundY },
     { type: "enemy", kind: "bug", x: 3200, y: groundY },
-    { type: "obstacle", kind: "spikes", x: 3400, y: groundY },
-    { type: "enemy", kind: "bug", x: 3600, y: groundY },
-    { type: "obstacle", kind: "spikes", x: 4800, y: groundY },
+    { type: "obstacle", kind: "spikes", x: 4400, y: groundY },
 
-    { type: "goal", kind: "flag", x: 5100, y: groundY },
+    { type: "goal", kind: "flag", x: 5300, y: groundY },
   ],
 },
 
